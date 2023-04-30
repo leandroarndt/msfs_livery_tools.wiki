@@ -1,4 +1,4 @@
-[![Header image](resources/header.jpg)](https://github.com/leandroarndt/msfs_livery_tools)
+[![Header image](https://github.com/leandroarndt/msfs_livery_tools/raw/main/resources/header.jpg)](https://github.com/leandroarndt/msfs_livery_tools)
 # MSFS Livery Tools
 
 MSFS Livery Tools is set of tools to help creating livery for existing aircrafts
