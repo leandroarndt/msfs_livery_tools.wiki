@@ -17,7 +17,8 @@ so that you can focus on your creative work:
 * Creating flag file for textures (.FLAGS) – not on the graphical user interface
 * Creating and updating package layout files ("layout.json")
 
-## Instalation and usage
+## Instalation
 
-Download latest [release](https://github.com/leandroarndt/msfs_livery_tools/releases) and use the provided tools or the GUI in a Python 3 interpreter.
-The command `python livery_tools.py` opens the Graphical User Interface.
+Download and install latest [release](https://github.com/leandroarndt/msfs_livery_tools/releases). A shortcut will be created in your windows menu. Refer to the [Usage](../Usage) for help.
+
+You may also download source code and use a Python interpreter.
