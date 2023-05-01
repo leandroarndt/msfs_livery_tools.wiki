@@ -1,0 +1,102 @@
+## Configuration
+
+After installing the [latest release](https://github.com/leandroarndt/msfs_livery_tools/releases), open MSFS Livery Tools. If you haven't installed [Microsoft's texconv tool](https://github.com/Microsoft/DirectXTex/wiki/Texconv) yet, install it and click at the "settings" menu or the cog button and choose the path to `texconv.exe`:
+
+![00 Settings](https://user-images.githubusercontent.com/325851/235390009-b890c333-9b86-4245-900d-503073f8b574.png)
+
+You may also change the "compress textures on build" to meet your needs.
+
+## New project
+
+First of all, select whether you want to join `model` and `texture` folders in your *project structure* – it should meet your work needs and won't affect the final package structure. When you create a new project, you're asked to choose a *folder* in which it will be located. A `livery.ini` file and a project structure will be created.
+
+![01 New project](https://user-images.githubusercontent.com/325851/235391446-56b3330b-7adb-4c36-9478-bbe0551e863a.png)
+
+## Project tab
+
+After that, you're presented with a blank project. You should change "title", "airplane folder" and "creator". All those fields, except "origin", have default values or are copied from the original airplane package. You can select the original plane folder at the "Project" tab, but it is better to choose it at the next tab. "Airplane folder" defines where your files will stay inside your package's `SimObjects\Airplanes` folder.
+
+![02 Project tab](https://user-images.githubusercontent.com/325851/235391989-b8468998-a4b1-4e20-bbc0-5e204e276337.png)
+
+## Aircraft tab
+
+At the "Aircraft" tab, you should choose the "base container", i.e. the folder containing the original livery. It lives inside the original package under `SimObjects\Airplanes` subfolders:
+
+![04 Base container selection](https://user-images.githubusercontent.com/325851/235392505-1209c926-7c7b-4ae0-8fbf-62f84bc9f324.png)
+
+Here you may also set a folder suffix to identify files specific to your livery, an optional tail number (registration) an which folders to include in your livery. "Texture" should always be selected, unless you don't want new textures on your livery.
+
+![03 Aircraft tab](https://user-images.githubusercontent.com/325851/235392700-941a08ea-ecb9-4082-a417-90bca1c8a2d1.png)
+
+## Registration number tab
+
+Under the "Registration number" tab, you find the options to modify the format of the external registration marks, namely font and stroke colors, and stroke size.
+
+![05 Registration number settings](https://user-images.githubusercontent.com/325851/235392905-4096b2b3-9d75-4fe2-b26f-1b7f65ec0d38.png)
+
+If you want to change the format of the external registration number, you should choose the "Panel" folder at the "Aircraft" tab (that tab is named after the `aircraft.cfg` file):
+
+![06 Aircraft tab with panel selected](https://user-images.githubusercontent.com/325851/235392997-e4ed13fe-7b2a-4a52-9629-078b63d794f4.png)
+
+## Actions
+
+The only mandatory action is "Pack livery": it's your final step building your package. Everything else is optional and most are intended for fine-tuning your project. They are all executed during packaging, according to the project configuration.
+
+### Texture actions
+
+#### Extract textures
+
+This action extracts textures from a glTF file, which should be your reference livery. You may use other tools to do this job, though. The model lives under `SimObjects\Airplanes\<base container>\model<suffix>` folder at the original package:
+
+![07 Select model to extract textures](https://user-images.githubusercontent.com/325851/235393686-2525e2b7-d247-4057-b264-1d1f13c70fba.png)
+
+This will also copy all `*.flags` files from the corresponding texture folder, alongside converting DDS textures into PNG files:
+
+![08 Extracted texture files](https://user-images.githubusercontent.com/325851/235394283-f134843f-97f8-49d6-96c4-f630c89523bc.png)
+
+#### Compress textures
+
+This converts PNG files from your `texture` or `model` folder (depending on the "join model and textures" option) into DDS files, ready for packaging. This is also done when packing the livery if the corresponding setting is selected (at the application-wide settings window).
+
+#### Create texture descriptors
+
+Creates JSON files for each DDS texture in your working folder.
+
+#### Create texture.cfg
+
+Creates `texture.cfg` file, usually for fine-tuning the texture inheritance hierarchy.
+
+### Aircraft action
+
+"Write aircraft.cfg" writes the corresponding file to your project folder, based on the original package's `aircraft.cfg`.
+
+### Panel actions
+
+#### Create blank panel.cfg
+
+Writes a `panel\panel.cfg` file in your project folder with the following content:
+
+    [VARIATION]
+    override_base_container = 0
+
+#### Copy original panel.cfg
+
+Copies the original `panel.cfg` file, adding the same content as "Create blank panel.cfg".
+
+#### Set registration colors
+
+Inserts or changes information on external registration marks according to the project configuration. This is not done by "Copy original panel.cfg"
+
+### Manifest action
+
+"Create manifest.json" creates a `manifest.json` file at your project folder mixing your project configuration and the original project manifest.
+
+### Package actions
+
+#### Pack livery
+
+This is the main action. It asks for you to choose a packaging folder and builds a complete package according to your project settings.
+
+#### Update layout.json
+
+Updates `layout.json` at your package folder (asks where it lives).
