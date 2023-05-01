@@ -100,3 +100,7 @@ This is the main action. It asks for you to choose a packaging folder and builds
 #### Update layout.json
 
 Updates `layout.json` at your package folder (asks where it lives).
+
+## Instalation and thumbnails
+
+Now that your package has been built, copy it to the `Community` folder of your Microsoft Flight Simulator 2020 installation and open the sim. Activate the developer tools in the configurations and enter the hangar. There you can see the new livery. After selecting it, you may go to the developer menu and create a thumbnail with `Tools > Aircraft Capture Tool`. Resizing it to the default size is still a "todo" on this app (for a short time).
