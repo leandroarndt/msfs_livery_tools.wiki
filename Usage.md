@@ -10,13 +10,13 @@ You may also change the "compress textures on build" to meet your needs.
 
 First of all, select whether you want to join `model` and `texture` folders in your *project structure* – it should meet your work needs and won't affect the final package structure. When you create a new project, you're asked to choose a *folder* in which it will be located. A `livery.ini` file and a project structure will be created.
 
-![01 New project](https://user-images.githubusercontent.com/325851/235391446-56b3330b-7adb-4c36-9478-bbe0551e863a.png)
+![01 New project](https://user-images.githubusercontent.com/325851/235523412-68514199-4b1f-4a5b-af0f-d4c211430bf0.png)
 
 ## Project tab
 
-After that, you're presented with a blank project. You should change "title", "airplane folder" and "creator". All those fields, except "origin", have default values or are copied from the original airplane package. You can select the original plane folder at the "Project" tab, but it is better to choose it at the next tab. "Airplane folder" defines where your files will stay inside your package's `SimObjects\Airplanes` folder.
+After that, you're presented with a blank project. You should change "title", "airplane folder" and "creator". All those fields, except "origin", have default values or are copied from the original airplane package. You can select the original plane folder at the "Project" tab, but it is better to choose it at the next tab. "Airplane folder" defines where your files will stay inside your package's `SimObjects\Airplanes` folder. It is also advisable to set "display name" as a short name to be exhibited at the livery selection window at the simulator.
 
-![02 Project tab](https://user-images.githubusercontent.com/325851/235391989-b8468998-a4b1-4e20-bbc0-5e204e276337.png)
+![02 Project tab](https://user-images.githubusercontent.com/325851/235523487-5cdf3bb0-7596-4ba9-a10d-2678341bb3a3.png)
 
 ## Aircraft tab
 
@@ -66,6 +66,16 @@ Creates JSON files for each DDS texture in your working folder.
 
 Creates `texture.cfg` file, usually for fine-tuning the texture inheritance hierarchy.
 
+### Thumbnail actions
+
+#### Add placeholder thumbnail
+
+Adds a placeholder `thumbnail.jpg` to your texture folder. You should later change it for an image taken with the "aircraft capture tool" at the simulator developer's menu.
+
+#### Resize thumbnail
+
+Creates a `thumbnail-small.jpg` at your texture folder by resizing the `thumbnail.jpg` to the appropriate size. This should done both for resizing a real livery capture and for the placeholder thumbnail.
+
 ### Aircraft action
 
 "Write aircraft.cfg" writes the corresponding file to your project folder, based on the original package's `aircraft.cfg`.
@@ -103,4 +113,4 @@ Updates `layout.json` at your package folder (asks where it lives).
 
 ## Instalation and thumbnails
 
-Now that your package has been built, copy it to the `Community` folder of your Microsoft Flight Simulator 2020 installation and open the sim. Activate the developer tools in the configurations and enter the hangar. There you can see the new livery. After selecting it, you may go to the developer menu and create a thumbnail with `Tools > Aircraft Capture Tool`. Resizing it to the default size is still a "todo" on this app (for a short time).
+Now that your package has been built, copy it to the `Community` folder of your Microsoft Flight Simulator 2020 installation and open the sim. Your livery is already available! Activate the developer tools in the configurations and enter the hangar. There you can see the new livery. After selecting it, you may go to the developer menu and create an image of your livery with `Tools > Aircraft Capture Tool`. You may resize it with the "resize thumbnail" action and either copy the `thumbnail-small.jpg` file or repack your livery.
