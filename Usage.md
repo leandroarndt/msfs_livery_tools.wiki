@@ -74,7 +74,7 @@ Adds a placeholder `thumbnail.jpg` to your texture folder. You should later chan
 
 #### Resize thumbnail
 
-Creates a `thumbnail-small.jpg` at your texture folder by resizing the `thumbnail.jpg` to the appropriate size. This should done both for resizing a real livery capture and for the placeholder thumbnail.
+Creates a `thumbnail-small.jpg` at your texture folder by resizing the `thumbnail.jpg` to the appropriate size. It also converts `thumbnail.png` from capture tool into JPEG and then resizes it.
 
 ### Aircraft action
 
