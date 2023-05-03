@@ -20,7 +20,7 @@ so that you can focus on your creative work:
 
 ## Instalation
 
-Download and install latest [release](https://github.com/leandroarndt/msfs_livery_tools/releases). A shortcut will be created in your windows menu. Refer to the [Usage](../Usage) for help.
+Download and install latest [release](https://github.com/leandroarndt/msfs_livery_tools/releases). A shortcut will be created in your windows menu. Refer to the [Usage](../Usage) and [Texture editing tips](../Texture-editing-tips) for help.
 
 You may also download source code and use a Python interpreter.
 
