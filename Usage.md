@@ -14,7 +14,7 @@ First of all, select whether you want to join `model` and `texture` folders in y
 
 ## Project tab
 
-After that, you're presented with a blank project. You should change "title", "airplane folder" and "creator". All those fields, except "origin", have default values or are copied from the original airplane package. You can select the original plane folder at the "Project" tab, but it is better to choose it at the next tab. "Airplane folder" defines where your files will stay inside your package's `SimObjects\Airplanes` folder. It is also advisable to set "display name" as a short name to be exhibited at the livery selection window at the simulator.
+After that, you're presented with a blank project. You should change "title", "airplane folder" and "creator". All those fields, except "origin", have default values or are copied from the original airplane package. You can select the original plane folder at the "Project" tab, but it is better to choose it at the next tab. "Airplane folder" defines where your files will stay inside your package's `SimObjects\Airplanes` folder – **it must have a unique value**. It is also advisable to set "display name" as a short name to be exhibited at the livery selection window at the simulator.
 
 ![02 Project tab](https://user-images.githubusercontent.com/325851/235523487-5cdf3bb0-7596-4ba9-a10d-2678341bb3a3.png)
 
