@@ -2,9 +2,11 @@
 
 After installing the [latest release](https://github.com/leandroarndt/msfs_livery_tools/releases), open MSFS Livery Tools. If you haven't installed [Microsoft's texconv tool](https://github.com/Microsoft/DirectXTex/wiki/Texconv) yet, install it and click at the "settings" menu or the cog button and choose the path to `texconv.exe`:
 
-![00 Settings](https://user-images.githubusercontent.com/325851/235390009-b890c333-9b86-4245-900d-503073f8b574.png)
+![00 Settings](https://user-images.githubusercontent.com/325851/236986370-4de64e99-29ba-41c6-9e13-27d1d7ce50cc.png)
 
-You may also change the "compress textures on build" to meet your needs.
+You should also select your MSFS 2020 package folder (or any other folder you want to search for packages). If you mark "Scan all folders under package path", the application will scan for packages outside the "Official" and "Community" folders. When you change those settings, reload packages by clicking on the proper entry at the "Edit" menu.
+
+The "compress new or modified textures on build" may be changed to meet your needs.
 
 ## New project
 
