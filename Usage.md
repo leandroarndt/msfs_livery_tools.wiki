@@ -48,13 +48,15 @@ The only mandatory action is "Pack livery": it's your final step building your p
 
 #### Extract textures
 
-This action extracts textures from a glTF file, which should be your reference livery. You may use other tools to do this job, though. The model lives under `SimObjects\Airplanes\<base container>\model<suffix>` folder at the original package:
+This action extracts textures referenced in a glTF file, which should be your reference livery. The model lives under `SimObjects\Airplanes\<base container>\model<suffix>` folder at the original package:
 
 ![07 Select model to extract textures](https://user-images.githubusercontent.com/325851/235393686-2525e2b7-d247-4057-b264-1d1f13c70fba.png)
 
 This will also copy all `*.flags` files from the corresponding texture folder, alongside converting DDS textures into PNG files:
 
 ![08 Extracted texture files](https://user-images.githubusercontent.com/325851/235394283-f134843f-97f8-49d6-96c4-f630c89523bc.png)
+
+If the reference model is located inside your MSFS package folder, this tool will also extract textures and flags from the fallback folders defined at `texture.cfg`.
 
 #### Compress textures
 
