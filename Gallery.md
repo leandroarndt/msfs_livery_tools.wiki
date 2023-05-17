@@ -38,7 +38,7 @@ Custom colors and metallic strip, branding, composite texture. The metallic stri
 
 # AS-33 Me
 
-Added a composite texture, changed color to cyan and added branding to Alexander-Schleicher 33.
+Added a composite texture, changed color to cyan and added branding to Madolo's Alexander-Schleicher 33.
 
 ![20230516215428_1](https://github.com/leandroarndt/msfs_livery_tools/assets/325851/16ebeec9-608c-4fc3-bdf1-0f270d6bbd6b)
 
