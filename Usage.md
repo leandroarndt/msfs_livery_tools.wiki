@@ -58,6 +58,10 @@ This will also copy all `*.flags` files from the corresponding texture folder, a
 
 If the reference model is located inside your MSFS package folder, this tool will also extract textures and flags from the fallback folders defined at `texture.cfg`.
 
+#### Convert DDS file
+
+This action lets you select one or more DDS files to converto to PNG and copy the respective `.flags` file to your project texture folder.
+
 #### Compress textures
 
 This converts PNG files from your `texture` or `model` folder (depending on the "join model and textures" option) into DDS files, ready for packaging. This is also done when packing the livery if the corresponding setting is selected (at the application-wide settings window).
