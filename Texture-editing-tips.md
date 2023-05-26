@@ -15,8 +15,6 @@ Use the provided tool (`Tools` -> `Create texture UV map`) to create a texture m
 
 ![Dicas 01 Máscaras e UV](https://user-images.githubusercontent.com/325851/236017446-7416092b-8c01-46ed-8642-57bcf4256cc8.png)
 
-MSFS Livery Tool doesn't extract UV maps [yet](https://github.com/leandroarndt/msfs_livery_tools/issues/4).
-
 ## Tip 3: organize your texture file
 
 Use layers to organize your painting work:
