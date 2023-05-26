@@ -7,11 +7,11 @@ Your working folder may lay inside your project directory, but you'd better use 
 * "blender" or "3DS" for 3D models, instead of the "model" folder.
 * "photoshop" or "gimp" for your texture painting work, instead of "texture".
 * "original textures" for original textures.
-* **Use the "texture" folder only for modified textures:** the simulator loads original textures according to the needs and your livery configuration.
+* **Use the "texture" folder only for modified textures:** the simulator loads original textures according to the needs and your livery configuration. Separating image files like this will make your livery smaller and faster to pack. You may want to do this separation only in an advanced stage of livery painting, though: your experience will tell how it works better for you.
 
 ## Tip 2: UV maps and masks
 
-Use a 3D editor to open your glTF model and export texture UV maps from it. After that, import the saved UV map into your drawing program and use it as a mask for your painting. It's advisable to let the ink spill over the mask into void spaces.
+Use the provided tool (`Tools` -> `Create texture UV map`) to create a texture map that will guide your creative work. After that, import the saved UV map into your drawing program and use it as a mask for your painting. It's advisable to let the ink spill over the mask into void spaces.
 
 ![Dicas 01 Máscaras e UV](https://user-images.githubusercontent.com/325851/236017446-7416092b-8c01-46ed-8642-57bcf4256cc8.png)
 
