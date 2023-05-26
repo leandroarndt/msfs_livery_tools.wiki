@@ -40,6 +40,16 @@ If you want to change the format of the external registration number, you should
 
 ![06 Aircraft tab with panel selected](https://user-images.githubusercontent.com/325851/235392997-e4ed13fe-7b2a-4a52-9629-078b63d794f4.png)
 
+## Tools menu
+
+### Create texture UV map
+
+This tool creates a texture map (also known as "UV map" or "paintkit") for a texture file – which must have the same name as the original texture file or converted PNG. Once you click this item, you'll be asked to select the destination folder for the map image files, the texture that should be mapped and the aircraft glTF model file. It will generate a set of PNG images, one for each mesh of the model, which you may use to help your painting job.
+
+| ![09 UV map](https://github.com/leandroarndt/msfs_livery_tools/assets/325851/5a0c22e2-e59a-42a7-af0b-222782ee23f1) |
+| :--: |
+| *As in the above image, the generated maps may be used as layers in an image editor to orient your painting.* |
+
 ## Actions
 
 The only mandatory action is "Pack livery": it's your final step building your package. Everything else is optional and most are intended for fine-tuning your project. They are all executed during packaging, according to the project configuration.
