@@ -11,7 +11,7 @@ Your working folder may lay inside your project directory, but you'd better use 
 
 ## Tip 2: UV maps and masks
 
-Use the provided tool (`Tools` -> `Create texture UV map`) to create a texture map that will guide your creative work. After that, import the saved UV map into your drawing program and use it as a mask for your painting. It's advisable to let the ink spill over the mask into void spaces.
+Use the provided tool (`Tools` -> `Create texture UV map`) to create a texture map that will guide your creative work. After that, import the saved UV map to your image editing software and use it as a mask for your painting. It's advisable to let the ink spill over the mask into void spaces.
 
 ![Dicas 01 Máscaras e UV](https://user-images.githubusercontent.com/325851/236017446-7416092b-8c01-46ed-8642-57bcf4256cc8.png)
 
