@@ -62,11 +62,11 @@ This action extracts textures referenced in a glTF file, which should be your re
 
 ![07 Select model to extract textures](https://user-images.githubusercontent.com/325851/235393686-2525e2b7-d247-4057-b264-1d1f13c70fba.png)
 
-This will also copy all `*.flags` files from the corresponding texture folder, alongside converting DDS textures into PNG files:
+This will also copy all `*.flags` and `*.dds.json` files from the corresponding texture folder, alongside converting DDS textures into PNG files:
 
 ![08 Extracted texture files](https://user-images.githubusercontent.com/325851/235394283-f134843f-97f8-49d6-96c4-f630c89523bc.png)
 
-If the reference model is located inside your MSFS package folder, this tool will also extract textures and flags from the fallback folders defined at `texture.cfg`.
+If the reference model is located inside your MSFS package folder, this tool will also extract textures, descriptors ("json") and flags from the fallback folders defined at `texture.cfg`.
 
 #### Convert DDS file
 
@@ -78,7 +78,7 @@ This converts PNG files from your `texture` or `model` folder (depending on the 
 
 #### Create texture descriptors
 
-Creates JSON files for each DDS texture in your working folder.
+Creates JSON files for each DDS texture in your working folder. It does not overwrite existing descriptors.
 
 #### Create texture.cfg
 
