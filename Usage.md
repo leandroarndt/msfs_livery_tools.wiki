@@ -40,6 +40,16 @@ If you want to change the format of the external registration number, you should
 
 ![06 Aircraft tab with panel selected](https://user-images.githubusercontent.com/325851/235392997-e4ed13fe-7b2a-4a52-9629-078b63d794f4.png)
 
+## Texture flags tab
+
+This tab allows you to edit or create texture descriptors (".dds.json" files) and flags files (".flags") to tell Microsoft Flight Simulator 2020 how to understand your livery textures.
+
+![10 Texture flags tab](https://github.com/leandroarndt/msfs_livery_tools/assets/325851/a2f02972-4336-4c2b-839c-153b520b9a17)
+
+From the descriptor part, the first two options should usually remain selected, since you're always going to use a compressed texture with MIP maps on the packaged livery. "Normal map" and "Composite texture", as can be inferred from the option names, tells if the file refers to a normal map or composite texture. "No gamma correction" informs that the simulator should not touch the intensity curves. "High quality" (seldom seen at ".dds.json" files) tells the simulator to keep this texture at a higher resolution during render.
+
+The ".flags" file is [described by Microsoft here](https://docs.flightsimulator.com/html/Asset_Creation/Textures/Textures.htm#flags) (with considerations regarding game performance) and it is worth reading.
+
 ## Tools menu
 
 ### Create texture UV map
