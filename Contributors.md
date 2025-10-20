@@ -1,5 +1,5 @@
 # Buy me a coffee
-(Waiting your contribution)
+(Waiting your contribution at https://buymeacoffee.com/leandro.a)
 
 # Code
 - Leandro Arndt (original author)
